@@ -1,0 +1,1 @@
+# Warehouse-Camera-Location-Scanner-Picker
